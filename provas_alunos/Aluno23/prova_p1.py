@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Wandilson da Silva Araújo Filho"       # preencha com seu nome completo
+MATRICULA = "2026211510494"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
@@ -21,7 +21,7 @@ MATRICULA = "__________________________"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+for é usado quando vc sabe quantas repetições precisa dar ja o while quando vc não sabe quando "parar de repetir"
 """
 
 
@@ -49,8 +49,17 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    pontuacao = ".,;!?"
+    texto_limpo = texto.lower().translate(
+        str.maketrans({sinal: " " for sinal in pontuacao})
+    )
+
+    contagem = {}
+    for palavra in texto_limpo.split():
+        contagem[palavra] = contagem.get(palavra, 0) + 1
+
+    return contagem
+    
 
 
 # ---------------------------------------------------------------------------
